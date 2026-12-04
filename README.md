@@ -5,7 +5,7 @@ A machine learning classification pipeline built in Python and scikit-learn to i
 
 ## Project Structure
 - `Assignment11.ipynb`: End-to-end Google Colab notebook covering preprocessing, GridSearchCV hyperparameter tuning, evaluation, feature importance mapping, and inference.
-- `Report.pdf`: Two-page technical report detailing methodology, performance metrics, and deployment architecture.
+- `Reportassignment11.pdf`: Two-page technical report detailing methodology, performance metrics, and deployment architecture.
 
 ## How to Run
 1. Open `Assignment11.ipynb` in Google Colab.
